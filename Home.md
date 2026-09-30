@@ -34,5 +34,8 @@ Ans : @SpringBootApplication - It is combination of following three annotation:-
 >        2. Setter based Injection
 >        3. Field Injection
 
+### 6. How does Spring resolves Circular dependency ?
+### 7. What are the different types of cache in Hibernate ?
+
 
 
